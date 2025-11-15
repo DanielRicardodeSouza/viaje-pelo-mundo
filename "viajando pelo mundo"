@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Viajando pelo Mundo</title>
+</head>
+<body>
+    <h1>Bem-vindo ao Viajando pelo Mundo!</h1>
+
+    <!-- Widget GetYourGuide -->
+    <div data-gyg-widget="auto" data-gyg-partner-id="SJLNHHF"></div>
+    <script src="https://widgets.getyourguide.com/dist/gyg-widget.js"></script>
+</body>
+</html>
